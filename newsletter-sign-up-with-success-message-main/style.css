@@ -1,0 +1,32 @@
+body{
+    background-color: black;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 40px;
+    padding-top: 50px;
+
+}
+
+form{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: 40px;
+    margin-right: 40px;
+    border-radius: 15px;
+    padding-bottom: 30px;
+}
+
+section .where{
+    padding-top: 20px;
+}
+
+button{
+    background-color: black;
+    padding-left: 30px;
+    color: white;
+    padding-right: 30px;
+    border: none;
+    border-radius: 10px;
+}
